@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Abhishek Bhardwaj 👋
 
-<!--
-**abhishekbhardwaj18/abhishekbhardwaj18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Mechanical Engineer (MSc Mechatronics) based in the UK, passionate about data-driven physical design. I specialise in combining traditional CAD workflows with Python and Machine Learning to create highly optimised, lightweight, and structurally sound engineering systems.
 
-Here are some ideas to get you started:
+### 🛠️ Core Engineering Stack
+* **CAD & Modelling:** Siemens NX, SolidWorks, Fusion 360, AutoCAD
+* **Simulation & Analysis:** Linear/Non-Linear FEA, Kinematic Motion, Topology Optimisation
+* **Manufacturing Validation:** Sheet Metal Design, GD&T (ASME/ISO), Engineering Drafting
+* **Data & Automation:** Python, Machine Learning (Scikit-learn), Pandas, QGIS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+* **[UAV Landing Gear System](https://github.com/abhishekbhardwaj18/UAV-Landing-Gear-Optimization):** A complete aerospace assembly featuring kinematic validation, root cause analysis (FEA), and shop-ready GD&T blueprints.
+* **[ML-Optimised Robotic Gripper](https://github.com/abhishekbhardwaj18/gripper-hub-fea-ml-optimization):** A simulation-driven design workflow using Random Forest ML models to reduce mass while maintaining safety factors.
+
+📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/abhishek-bhardwaj-8b9684170) | abhishekbhardwaj18.ab@gmail.com
